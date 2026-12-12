@@ -1,0 +1,87 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1f2a1f;
+  background: #f4f6ef;
+}
+main {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.card {
+  background: #fff;
+  border: 1px solid #cdd6c0;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+label {
+  display: block;
+  margin: 0.5rem 0;
+}
+label.inline {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+input:not([type='checkbox']) {
+  display: block;
+  width: 100%;
+  padding: 0.4rem;
+  box-sizing: border-box;
+}
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.75rem;
+}
+button {
+  padding: 0.4rem 0.8rem;
+  margin: 0.2rem 0.2rem 0.2rem 0;
+  min-height: 2.25rem;
+}
+ol.ranking,
+ul.sites {
+  padding-left: 0;
+  list-style: none;
+}
+ol.ranking li,
+ul.sites li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+ol.ranking li span,
+ul.sites li span {
+  flex: 1;
+}
+code {
+  word-break: break-all;
+}
+.error,
+[role='alert'] {
+  color: #8a1c1c;
+}
+.checks {
+  list-style: none;
+  padding: 0;
+}
+.pass {
+  color: #1d6b2f;
+}
+.fail {
+  color: #8a1c1c;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+th,
+td {
+  text-align: left;
+  border-bottom: 1px solid #dde3d3;
+  padding: 0.35rem 0.5rem;
+}
+.muted {
+  color: #5d6b5d;
+}
